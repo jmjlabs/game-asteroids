@@ -1,0 +1,16 @@
+{
+  "name": "@jmjlabs/game-asteroids",
+  "version": "1.0.0",
+  "description": "Vector-kinematic HTML5 Canvas Asteroids arcade engine featuring Newtonian thrust inertia, toroidal wrap-around geometry, 3-tier polygon fragmentation, saucer gunships, and SAT/point-in-polygon collision.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "bun run scripts/build.ts",
+    "test": "bun test",
+    "lint": "bunx tsc --noEmit"
+  },
+  "devDependencies": {
+    "bun-types": "^1.2.0",
+    "typescript": "^5.7.0"
+  }
+}

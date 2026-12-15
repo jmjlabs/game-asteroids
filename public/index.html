@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>game-asteroids | @jmjlabs Vector Kinematics & Toroidal Space Engine</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="layout">
+    <header class="topbar">
+      <div class="brand">
+        <span class="badge">jmjlabs</span>
+        <h1>game-asteroids</h1>
+      </div>
+      <div class="controls">
+        <button id="start-btn" type="button" class="btn btn-primary">New Flight</button>
+        <button id="pause-btn" type="button" class="btn">Pause</button>
+        <button id="sound-btn" type="button" class="btn">Audio: On</button>
+      </div>
+    </header>
+
+    <section class="stage-wrap">
+      <canvas id="asteroids-canvas" width="900" height="620" aria-label="Asteroids Vector Space"></canvas>
+    </section>
+
+    <footer class="statusbar">
+      <div class="keyhints">
+        <span><strong>Rotate:</strong> &larr; / &rarr; or A / D</span>
+        <span><strong>Thrust:</strong> &uarr; or W</span>
+        <span><strong>Fire:</strong> Space</span>
+        <span><strong>Hyperspace:</strong> Shift / H</span>
+        <span><strong>Pause:</strong> P</span>
+      </div>
+      <div class="telemetry" id="telemetry">120 Hz Vector Physics | Sector Clear</div>
+    </footer>
+  </main>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
